@@ -126,13 +126,15 @@ The configuration is stored in a JSON file (`config.json`), which includes the f
 
 ```json
 {
-  "source_folder": "C:/epub",
-  "sent_folder": "C:/epub/backup",
-  "smtp_server": "securesmtp.t-online.de",
-  "smtp_port": 587,
-  "username": "your-email@domain.com",
-  "password": "your-email-password",
-  "receiver_email": "your-kindle@kindle.com"
+    "source_folder": "C:/epub",
+    "sent_folder": "C:/epub/backup",
+    "smtp_server": "securesmtp.t-online.de",
+    "smtp_port": 587,
+    "username": "send_email@t-online.de",
+    "password": "asdkalsdkald",
+    "kindle1": "bsp1@kindle.com",
+    "kindle2": "bsp2@kindle.com",
+    "active_kindle": "kindle1"
 }
 
 
