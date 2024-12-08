@@ -19,7 +19,7 @@ To get started with the **EPUB Mail Sender for Kindle**, follow these steps:
 1. **Clone the Repository**:
    Clone the repository to your local machine using the following command:
    ```bash
-   git clone https://github.com/YOURUSERNAME/EPUB-Mail-Sender.git
+   git clone https://github.com/RamonWeb/EPUB-Mail-Sender-to-Kindle.git
    ```
 
 2. **Install Dependencies**:
@@ -41,9 +41,9 @@ To get started with the **EPUB Mail Sender for Kindle**, follow these steps:
    ```
 
 4. **Run the Program**:
-   To run the program, simply double-click on `Kindle_Send.pyw` or run it from the terminal:
+   To run the program, simply double-click on `Kindle_Send_Updated.pyw` or run it from the terminal:
    ```bash
-   python Kindle_Send.pyw
+   python Kindle_Send_Updated.pyw
    ```
 
 Now, you should be ready to use the program and configure it to send EPUB files to your Kindle device.
@@ -58,7 +58,7 @@ The **EPUB Mail Sender for Kindle** program allows you to send EPUB files to you
 ## Step-by-Step Guide
 
 1. **Launch the Program**:
-   - Double-click `Kindle_Send.pyw` to start the program.
+   - Double-click `Kindle_Send_Updated.pyw` to start the program.
 
 2. **Configure the Settings**:
    - **Source Folder**: Select the folder where your EPUB files are stored.
